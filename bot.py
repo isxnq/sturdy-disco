@@ -19,7 +19,7 @@ async def check_dice(update: Update, context):
                 f"🎉 У НАС ЕСТЬ ПОБЕДИТЕЛЬ! 🎉\n"
                 f"Игрок @{username} выбил три семёрки 🎰!\n"
                 f"🏆 Чтобы получить свой приз, срочно напиши ему:\n"
-                f"@{username}\n\n"
+                f"@drimew\n\n"
                 f"Поздравляем! 🚀"
             )
 
